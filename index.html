@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<header>
+    <h1 class="text-white font-bold bg-amber-950 text-2xl p-6 flex justify-center">Coffee Masters</h1>
+</header>
+
+<body>
+    <div class="container grid grid-cols-2 grid p-10 gap-10" style="height: 600px; width: 1400px;">
+        <div class="box box1 col-start-1 col-end-2 row-start-1 row-span-2 bg-pink-100 rounded-md">
+            <div class="row flex flex-row gap-70 p-10 border-b-1 border-yellow-950">
+                <div class="column flex flex-col">
+                    <p class="text-black font-bold">Cappucino</p>
+                    <span class="text-yellow-950">Light Foam</span>
+                </div>
+                <p>$6.00</p>
+            </div>
+            <div class="row flex flex-row gap-70 p-10 border-b-1 border-yellow-950">
+                <div class="column flex flex-col">
+                    <p class="text-black font-bold">Cappucino</p>
+                    <span class="text-yellow-950">Light Foam</span>
+                </div>
+                <p>$6.00</p>
+            </div>
+            <div class="row flex flex-row gap-70 p-10 border-b-1 border-yellow-950">
+                <div class="column flex flex-col">
+                    <p class="text-black font-bold">Cappucino</p>
+                    <span class="text-yellow-950">Light Foam</span>
+                </div>
+                <p>$6.00</p>
+            </div>
+        </div>
+        <div class="box box2 col-start-2 col-end-3 row-start-1 row-end-2 bg-pink-100 rounded-md">
+            <input type="text" placeholder="Name for order" style="width: 500px; height: 50px;">
+        </div>
+        <div class="box box3 col-start-2 col-end-3 row-start-2 row-end-3 bg-pink-100 rounded-md">
+            <div class="flex justify-center">
+                <input type="text" placeholder="Card number" style="width: 400px;">
+                <input type="text" placeholder="CCV number">
+            </div>
+        </div>
+
+        <div class="tablitsa flex gap-70 flex justify-center">
+            <div class="column flex flex-col">
+                <p>Subtotal:</p>
+                <p>Tax:</p>
+                <p>Total:</p>
+            </div>
+            <div class="column flex flex-col">
+                <p>$19.27</p>
+                <p>$0.96</p>
+                <p>$20.23</p>
+            </div>
+        </div>
+        <div class="flex justify-center mt-5"> <button class="bg-orange-300 rounded-full font-bold"
+                style="width: 1000px; height: 35px;">Place order</button>
+        </div>
+
+</body>
+
+</html>
